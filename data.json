@@ -1,16 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:33:08.736954",
+  "generated_at": "2026-12-01T09:46:52.818868",
   "count": 9,
   "cards": [
-    {
-      "asin": "B0CQHKKKXG",
-      "title": "まいみ！",
-      "author": "神谷もち",
-      "image": "https://m.media-amazon.com/images/I/41UAfZW5WVL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CQHKKKXG?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
     {
       "asin": "B0CJ3GHPGV",
       "title": "第18巻「グレーゾーン編②」 エスプレッソ・コーラ",
@@ -21,66 +12,75 @@
       "source": "recommended"
     },
     {
-      "asin": "B0CPXR2BGT",
-      "title": "【3】店員さんが怖い！声をかけられたくない「私」が服を買うまでの話 『アパレる』まとめ集",
-      "author": "ぼのこ",
-      "image": "https://m.media-amazon.com/images/I/41Y5v1P4UbL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CPXR2BGT?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "asin": "B0CQXH39QF",
+      "title": "夫が連れてきた謎のママ友 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/41bYbJMLLJL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CQXH39QF?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "インディーズ",
       "source": "recommended"
     },
     {
-      "asin": "B0CXJS736H",
-      "title": "第42巻「抑圧された妖精編④」 エスプレッソ・コーラ",
-      "author": "ほっかむりゆり子",
-      "image": "https://m.media-amazon.com/images/I/31OV8trh72L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CXJS736H?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "青年",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CPS6WTXQ",
-      "title": "【2】販売員1年目。これが業界の『リアル』だ！ 『アパレる』まとめ集",
-      "author": "ぼのこ",
-      "image": "https://m.media-amazon.com/images/I/41Bx3Jt-3ZL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CPS6WTXQ?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "asin": "B0CPYLCZT8",
+      "title": "安心して結婚したはずなのに 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/41lPddJ7l1L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPYLCZT8?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "インディーズ",
       "source": "recommended"
     },
     {
-      "asin": "B0CW1JY522",
-      "title": "第48巻「崩壊カルテット編①」 エスプレッソ・コーラ",
-      "author": "ほっかむりゆり子",
-      "image": "https://m.media-amazon.com/images/I/41h82ld4BHL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CW1JY522?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "asin": "B0CSTV2X2B",
+      "title": "立ち飲み屋のおじさんが教えてくれたこと 立ち飲み屋のおじさんの一言",
+      "author": "おたみ",
+      "image": "https://m.media-amazon.com/images/I/41s74RcBxHL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CSTV2X2B?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "青年",
       "source": "recommended"
     },
     {
-      "asin": "B0CLDDKT7R",
-      "title": "第22巻「不登校・LD編③」 エスプレッソ・コーラ",
+      "asin": "B0CPB1936L",
+      "title": "僕は妻の浮気を疑っている 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/41tfzf3pcnL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPB1936L?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CQ271P4M",
+      "title": "気になる彼の元カノ 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/41QSR6sF7kL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CQ271P4M?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CYV9GQGX",
+      "title": "第44巻「オンライン編②」 エスプレッソ・コーラ",
       "author": "ほっかむりゆり子",
-      "image": "https://m.media-amazon.com/images/I/31qvLMDTnvL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CLDDKT7R?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31aCOkXOj9L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CYV9GQGX?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "青年",
       "source": "recommended"
     },
     {
-      "asin": "B0CTHSP3S1",
-      "title": "第45巻「オンライン編③」 エスプレッソ・コーラ",
-      "author": "ほっかむりゆり子",
-      "image": "https://m.media-amazon.com/images/I/31MazLrBSVL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CTHSP3S1?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "青年",
+      "asin": "B0CNP9YBF8",
+      "title": "私の彼氏に恋するおば様 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/51pJMfTxzYL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CNP9YBF8?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
       "source": "recommended"
     },
     {
-      "asin": "B0D1KFR7VS",
-      "title": "第47巻「オンライン編⑤」 エスプレッソ・コーラ",
-      "author": "ほっかむりゆり子",
-      "image": "https://m.media-amazon.com/images/I/31SqC1YdUgL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0D1KFR7VS?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "青年",
+      "asin": "B0CPV1MBXG",
+      "title": "【1】主人公「春子」が販売員になるまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41P5+nQqSJL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPV1MBXG?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
       "source": "recommended"
     }
   ]
