@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-10T09:17:04.547684",
-  "count": 9,
+  "generated_at": "2026-12-11T10:49:16.588500",
+  "count": 4,
   "cards": [
     {
-      "asin": "B0CQXH39QF",
-      "title": "夫が連れてきた謎のママ友 読者さんの恋愛・浮気体験談",
-      "author": "3cha",
-      "image": "https://m.media-amazon.com/images/I/41bYbJMLLJL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CQXH39QF?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "asin": "B0CPXR2BGT",
+      "title": "【3】店員さんが怖い！声をかけられたくない「私」が服を買うまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Y5v1P4UbL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPXR2BGT?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPV1MBXG",
+      "title": "【1】主人公「春子」が販売員になるまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41P5+nQqSJL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPV1MBXG?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "インディーズ",
       "source": "recommended"
     },
@@ -21,66 +30,12 @@
       "source": "recommended"
     },
     {
-      "asin": "B0CZ6X9T8M",
-      "title": "施術ミスを認めない美容師にブチ切れた話 ぼめそのエッセイ漫画集",
-      "author": "ぼめそ",
-      "image": "https://m.media-amazon.com/images/I/412n3Jd9jfL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CZ6X9T8M?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CW33TNVL",
-      "title": "パパ友はストーカー３ らっさむ漫画まとめ",
-      "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41f-SCppAIL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CW33TNVL?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CQ5N7PZV",
-      "title": "ありえない夢の国デート 人間まおが描いたみんなの体験記",
-      "author": "人間まお",
-      "image": "https://m.media-amazon.com/images/I/41TIurNXtAL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CQ5N7PZV?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CPYLCZT8",
-      "title": "安心して結婚したはずなのに 読者さんの恋愛・浮気体験談",
-      "author": "3cha",
-      "image": "https://m.media-amazon.com/images/I/41lPddJ7l1L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CPYLCZT8?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CT2YRFRG",
-      "title": "パパ友はストーカー（1） らっさむ漫画まとめ",
-      "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41+sBwqUF+L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CT2YRFRG?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
       "asin": "B0CW1NHQ1F",
       "title": "もう触れないキミ　日常",
       "author": "タツノコ。",
       "image": "https://m.media-amazon.com/images/I/51udTy8QR8L._SL500_.jpg",
       "url": "https://www.amazon.co.jp/dp/B0CW1NHQ1F?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "少年",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CYVR3DL1",
-      "title": "パパ友はストーカー５ らっさむ漫画まとめ",
-      "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41V8XTEP16L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CYVR3DL1?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
       "source": "recommended"
     }
   ]
