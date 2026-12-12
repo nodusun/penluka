@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-11T10:49:16.588500",
-  "count": 4,
+  "generated_at": "2026-12-12T10:54:34.529261",
+  "count": 9,
   "cards": [
     {
-      "asin": "B0CPXR2BGT",
-      "title": "【3】店員さんが怖い！声をかけられたくない「私」が服を買うまでの話 『アパレる』まとめ集",
-      "author": "ぼのこ",
-      "image": "https://m.media-amazon.com/images/I/41Y5v1P4UbL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CPXR2BGT?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "asin": "B0CZDTND4R",
+      "title": "もう触れないキミ【同人版】8巻",
+      "author": "タツノコ。",
+      "image": "https://m.media-amazon.com/images/I/41ruimVNDwL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CZDTND4R?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "少年",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CV6XFKVP",
+      "title": "パパ友はストーカー２ らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41vX0OZEq6L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CV6XFKVP?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "インディーズ",
       "source": "recommended"
     },
@@ -21,12 +30,39 @@
       "source": "recommended"
     },
     {
-      "asin": "B0CZDTND4R",
-      "title": "もう触れないキミ【同人版】8巻",
-      "author": "タツノコ。",
-      "image": "https://m.media-amazon.com/images/I/41ruimVNDwL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CZDTND4R?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "少年",
+      "asin": "B0CW1BWQRK",
+      "title": "パパ友はストーカー4 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41NMSPsnEdL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CW1BWQRK?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPS6WTXQ",
+      "title": "【2】販売員1年目。これが業界の『リアル』だ！ 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Bx3Jt-3ZL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPS6WTXQ?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0D1LRJ7NB",
+      "title": "パパ友はストーカー6 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41LtfJp7KCL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0D1LRJ7NB?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CYVR3DL1",
+      "title": "パパ友はストーカー５ らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41V8XTEP16L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CYVR3DL1?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
       "source": "recommended"
     },
     {
@@ -36,6 +72,15 @@
       "image": "https://m.media-amazon.com/images/I/51udTy8QR8L._SL500_.jpg",
       "url": "https://www.amazon.co.jp/dp/B0CW1NHQ1F?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "少年",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPXR2BGT",
+      "title": "【3】店員さんが怖い！声をかけられたくない「私」が服を買うまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Y5v1P4UbL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPXR2BGT?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
       "source": "recommended"
     }
   ]
