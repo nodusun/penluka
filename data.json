@@ -1,52 +1,7 @@
 {
-  "generated_at": "2026-12-16T09:27:52.240127",
+  "generated_at": "2026-12-17T01:44:02.285732",
   "count": 9,
   "cards": [
-    {
-      "asin": "B0CV6XFKVP",
-      "title": "パパ友はストーカー２ らっさむ漫画まとめ",
-      "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41vX0OZEq6L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CV6XFKVP?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0HS312SH5",
-      "title": "家族より友達を優先した夫の末路～外面がいい夫の本性～（1） 尾持トモ 傑作漫画劇場",
-      "author": "尾持トモ",
-      "image": "https://m.media-amazon.com/images/I/51Vg2Ip9QmL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0HS312SH5?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "女性",
-      "source": "women"
-    },
-    {
-      "asin": "B0CPB1936L",
-      "title": "僕は妻の浮気を疑っている 読者さんの恋愛・浮気体験談",
-      "author": "3cha",
-      "image": "https://m.media-amazon.com/images/I/41tfzf3pcnL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CPB1936L?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CZDTND4R",
-      "title": "もう触れないキミ【同人版】8巻",
-      "author": "タツノコ。",
-      "image": "https://m.media-amazon.com/images/I/41ruimVNDwL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CZDTND4R?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "少年",
-      "source": "recommended"
-    },
-    {
-      "asin": "B0CT2YRFRG",
-      "title": "パパ友はストーカー（1） らっさむ漫画まとめ",
-      "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41+sBwqUF+L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CT2YRFRG?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "インディーズ",
-      "source": "recommended"
-    },
     {
       "asin": "B0CW1BWQRK",
       "title": "パパ友はストーカー4 らっさむ漫画まとめ",
@@ -57,11 +12,47 @@
       "source": "recommended"
     },
     {
-      "asin": "B0D1LRJ7NB",
-      "title": "パパ友はストーカー6 らっさむ漫画まとめ",
+      "asin": "B0CQ1L5C1R",
+      "title": "らっさむショート漫画まとめ らっさむ漫画まとめ",
       "author": "らっさむ",
-      "image": "https://m.media-amazon.com/images/I/41LtfJp7KCL._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0D1LRJ7NB?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41pHz+HBLKL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CQ1L5C1R?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPV1MBXG",
+      "title": "【1】主人公「春子」が販売員になるまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41P5+nQqSJL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPV1MBXG?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CZ6X9T8M",
+      "title": "施術ミスを認めない美容師にブチ切れた話 ぼめそのエッセイ漫画集",
+      "author": "ぼめそ",
+      "image": "https://m.media-amazon.com/images/I/412n3Jd9jfL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CZ6X9T8M?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPXR2BGT",
+      "title": "【3】店員さんが怖い！声をかけられたくない「私」が服を買うまでの話 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Y5v1P4UbL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPXR2BGT?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPS6WTXQ",
+      "title": "【2】販売員1年目。これが業界の『リアル』だ！ 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Bx3Jt-3ZL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPS6WTXQ?tag=penluka-22&linkCode=osi&th=1&psc=1",
       "genre": "インディーズ",
       "source": "recommended"
     },
@@ -75,12 +66,21 @@
       "source": "recommended"
     },
     {
-      "asin": "B0CW1NHQ1F",
-      "title": "もう触れないキミ　日常",
-      "author": "タツノコ。",
-      "image": "https://m.media-amazon.com/images/I/51udTy8QR8L._SL500_.jpg",
-      "url": "https://www.amazon.co.jp/dp/B0CW1NHQ1F?tag=penluka-22&linkCode=osi&th=1&psc=1",
-      "genre": "少年",
+      "asin": "B0CPB1936L",
+      "title": "僕は妻の浮気を疑っている 読者さんの恋愛・浮気体験談",
+      "author": "3cha",
+      "image": "https://m.media-amazon.com/images/I/41tfzf3pcnL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPB1936L?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPWDGQQ9",
+      "title": "義母の言葉に泣き崩れた話 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41D9ZgZxNKL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPWDGQQ9?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
       "source": "recommended"
     }
   ]
