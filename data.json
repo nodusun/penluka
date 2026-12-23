@@ -1,5 +1,87 @@
 {
-  "generated_at": "2026-12-22T02:35:36.153465",
-  "count": 0,
-  "cards": []
+  "generated_at": "2026-12-23T01:09:34.434517",
+  "count": 9,
+  "cards": [
+    {
+      "asin": "B0CPVDY26S",
+      "title": "美容室でもやった話 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41Liju4p+EL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPVDY26S?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPS6WTXQ",
+      "title": "【2】販売員1年目。これが業界の『リアル』だ！ 『アパレる』まとめ集",
+      "author": "ぼのこ",
+      "image": "https://m.media-amazon.com/images/I/41Bx3Jt-3ZL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPS6WTXQ?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPWDS5N9",
+      "title": "意を決して家に穴開けた話 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41jpPYJl1wL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPWDS5N9?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CQ1L5C1R",
+      "title": "らっさむショート漫画まとめ らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41pHz+HBLKL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CQ1L5C1R?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPV4Z9T2",
+      "title": "理想の結婚相手を追い求める後輩ちゃんを変えたある出来事 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41pBkkZ6w+L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPV4Z9T2?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CZ6X9T8M",
+      "title": "施術ミスを認めない美容師にブチ切れた話 ぼめそのエッセイ漫画集",
+      "author": "ぼめそ",
+      "image": "https://m.media-amazon.com/images/I/412n3Jd9jfL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CZ6X9T8M?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CPWDGQQ9",
+      "title": "義母の言葉に泣き崩れた話 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41D9ZgZxNKL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CPWDGQQ9?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CV6XFKVP",
+      "title": "パパ友はストーカー２ らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41vX0OZEq6L._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CV6XFKVP?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    },
+    {
+      "asin": "B0CW1BWQRK",
+      "title": "パパ友はストーカー4 らっさむ漫画まとめ",
+      "author": "らっさむ",
+      "image": "https://m.media-amazon.com/images/I/41NMSPsnEdL._SL500_.jpg",
+      "url": "https://www.amazon.co.jp/dp/B0CW1BWQRK?tag=penluka-22&linkCode=osi&th=1&psc=1",
+      "genre": "インディーズ",
+      "source": "recommended"
+    }
+  ]
 }
